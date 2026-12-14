@@ -46,7 +46,7 @@ BioLabCalc includes a default catalog of verified public-domain reference sequen
 - `T3_PROMOTER` (20 bp): Bacteriophage T3 RNA Polymerase Promoter
 - `GLUK2_EXON1_AMPLICON` (120 bp): Diagnostic PCR amplicon for human GRIK2 exon 1
 - `GLUA1_LBD_CDS` (753 bp): Ligand-binding domain (S1S2) coding sequence of human GRIA1
-- `AB9SR_APTAMER` (79 nt): High-affinity synthetic RNA aptamer
+- `SYNTH_RNA_APTAMER` (27 nt): Synthetic hairpin RNA aptamer control
 - `EGFP_CDS` (720 bp): Enhanced Green Fluorescent Protein reporter gene
 - `HIS6_TEV_TAG` (39 bp): Hexahistidine affinity tag fused to a TEV protease cleavage site
 - `KANR_CDS` (816 bp): Kanamycin / neomycin resistance gene (aphA-3)
